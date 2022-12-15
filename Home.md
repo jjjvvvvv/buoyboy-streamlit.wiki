@@ -1,5 +1,3 @@
-Welcome to the buoyboy wiki!
-
 on the horizon
 - intereactive maps
 - UX focused form to create a 'local' experience: test on NE, SE, Cali, HA || map to pick buoys --> user's buoy list --> interactive multiline chart 
